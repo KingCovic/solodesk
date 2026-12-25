@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="description" content="A simple workspace for freelancers and independent creators.">
+<title>SoloDesk — Your work, in one place</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar"><a class="brand" href="#"><b>S</b> solo<span>desk</span></a><p class="label">WORKSPACE</p>
+<nav><button class="active" data-view="overview">▦ &nbsp; Overview</button><button data-view="clients">♙ &nbsp; Clients</button><button data-view="invoices">▤ &nbsp; Invoices</button></nav>
+<div class="side-note"><strong>Small steps add up.</strong><p>Keep your freelance work moving, one task at a time.</p></div>
+<div class="profile"><b>Y</b><span><strong>Your workspace</strong><small>Personal account</small></span></div></aside>
+<main><header><span>Workspace / <strong id="crumb">Overview</strong></span><button class="primary" id="newInvoice">＋ New invoice</button></header>
+<section id="app" class="page"></section><footer>SoloDesk · Early access prototype · Built for independent work</footer></main>
+</div>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+<script src="app.js"></script>
+</body></html>
